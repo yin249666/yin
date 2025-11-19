@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>滇小语 - 云南概况及方言翻译</title>
+    <!-- 引入样式文件 -->
+    <link rel="stylesheet" href="/yin/style.css">
+</head>
+<body>
+    <!-- 聊天容器 -->
+    <div class="chat-container">
+        <!-- 顶部栏（头像+名称） -->
+        <div class="top-bar">
+            <img src="avatar(1).png" alt="滇小语头像" class="avatar">
+            <div class="name-info">
+                <div class="name">滇小语</div>
+                <div class="sub-name">内容由AI生成</div>
+            </div>
+        </div>
+
+        <!-- 聊天记录区域 -->
+        <div class="chat-history" id="chatHistory">
+            <!-- 机器人欢迎消息（默认显示） -->
+            <div class="robot-msg">
+                <div class="msg-content">我是滇小语，能让你更了解云南及精准翻译云南方言！</div>
+            </div>
+        </div>
+
+        <!-- 输入区域 -->
+        <div class="input-area">
+            <input type="text" id="dialectInput" placeholder="发消息或按住说话...">
+            <button id="sendBtn">发送</button>
+        </div>
+    </div>
+
+    <!-- 引入交互逻辑 -->
+    <script src="script.js"></script>
+</body>
+</html>

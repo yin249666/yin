@@ -1,0 +1,105 @@
+/* 全局样式 */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "微软雅黑", sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* 聊天容器（整体） */
+.chat-container {
+    width: 100%;
+    max-width: 400px; /* 模仿手机端宽度 */
+    height: 100vh;
+    margin: 0 auto;
+    background: url("bg.jpg") no-repeat center; /* 背景图 */
+    background-size: cover;
+    position: relative;
+}
+
+/* 顶部栏（头像+名称） */
+.top-bar {
+    padding: 15px 10px;
+    display: flex;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.3); /* 半透明背景 */
+}
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* 圆形头像 */
+}
+.name-info {
+    margin-left: 10px;
+    color: white;
+}
+.name {
+    font-size: 16px;
+    font-weight: bold;
+}
+.sub-name {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+/* 聊天记录区域 */
+.chat-history {
+    height: calc(100vh - 120px); /* 留出顶部和输入区域的高度 */
+    padding: 15px 10px;
+    overflow-y: auto; /* 内容过多时滚动 */
+}
+
+/* 机器人消息样式 */
+.robot-msg {
+    margin: 10px 0;
+}
+.robot-msg .msg-content {
+    background-color: rgba(102, 80, 57, 0.8); /* 截图里的棕色气泡 */
+    color: white;
+    max-width: 70%;
+    padding: 10px 15px;
+    border-radius: 18px;
+    border-bottom-left-radius: 5px; /* 气泡尖角效果 */
+    display: inline-block;
+}
+
+/* 用户消息样式 */
+.user-msg {
+    margin: 10px 0;
+    text-align: right;
+}
+.user-msg .msg-content {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #333;
+    max-width: 70%;
+    padding: 10px 15px;
+    border-radius: 18px;
+    border-bottom-right-radius: 5px;
+    display: inline-block;
+}
+
+/* 输入区域 */
+.input-area {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.3);
+    display: flex;
+    gap: 10px;
+}
+#dialectInput {
+    flex: 1;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+}
+#sendBtn {
+    padding: 8px 15px;
+    background-color: #665039;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
